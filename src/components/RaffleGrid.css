@@ -1,0 +1,147 @@
+.raffle-grid {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.raffle-grid__header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.raffle-grid__header h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.raffle-grid__header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.raffle-grid__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.raffle-grid__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+}
+
+.selected-count {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.confirm-button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.confirm-button:hover:not(:disabled) {
+  background-color: #0b5ed7;
+}
+
+.confirm-button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.loading-message,
+.error-message {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.loading-message {
+  color: #6c757d;
+  font-size: 18px;
+}
+
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+.error-message h3 {
+  margin-top: 0;
+  color: #dc3545;
+}
+
+.error-message button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.error-message button:hover {
+  background-color: #0b5ed7;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .raffle-grid {
+    padding: 15px;
+  }
+  
+  .raffle-grid__container {
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    gap: 8px;
+  }
+  
+  .raffle-grid__footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .selected-count {
+    font-size: 16px;
+  }
+  
+  .confirm-button {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .raffle-grid {
+    padding: 10px;
+  }
+  
+  .raffle-grid__container {
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 6px;
+  }
+  
+  .raffle-grid__header h2 {
+    font-size: 20px;
+  }
+  
+  .raffle-grid__header p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,67 @@
+.raffle-number {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.raffle-number:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.raffle-number--available {
+  background-color: #f8f9fa;
+  border-color: #dee2e6;
+  color: #212529;
+}
+
+.raffle-number--available:hover {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.raffle-number--selected {
+  background-color: #0d6efd;
+  border-color: #0b5ed7;
+  color: white;
+}
+
+.raffle-number--reserved {
+  background-color: #ffc107;
+  border-color: #ffb000;
+  color: #212529;
+  cursor: not-allowed;
+}
+
+.raffle-number--purchased {
+  background-color: #198754;
+  border-color: #157347;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .raffle-number {
+    width: 50px;
+    height: 50px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .raffle-number {
+    width: 40px;
+    height: 40px;
+    font-size: 10px;
+  }
+}
